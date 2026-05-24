@@ -135,18 +135,18 @@ This project demonstrates:
 ---
 
 ## Live URL
-registration-wizard-5mxbiijc8-kchakritha143s-projects.vercel.app
+https://vercel.com/kchakritha143s-projects/registration-wizard/2dT61HC71BazdLz7wnDEcdhu599Y
 
 ## Screenshots
 
-# Step-01 : Personal Information
+### Step-01 : Personal Information
 <img width="1916" height="1080" alt="Screenshot 2026-05-24 224038" src="https://github.com/user-attachments/assets/060d142b-744c-4a48-b236-7c0b5513876b" />
 
-# Step-02 : Account Details
+### Step-02 : Account Details
 <img width="1919" height="1029" alt="Screenshot 2026-05-24 224117" src="https://github.com/user-attachments/assets/a4c14d6c-1782-424b-b807-834e9e430287" />
 
-# Step-03 : Review Details
+### Step-03 : Review Details
 <img width="1919" height="1037" alt="Screenshot 2026-05-24 224135" src="https://github.com/user-attachments/assets/7011eea1-eea4-4d96-b055-566374201564" />
 
-# Success page
+### Success page
 <img width="1912" height="1083" alt="Screenshot 2026-05-24 224149" src="https://github.com/user-attachments/assets/16b1267b-00d0-4028-b761-fc1af4df26dd" />
