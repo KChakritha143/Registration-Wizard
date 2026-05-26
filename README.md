@@ -140,13 +140,13 @@ https://vercel.com/kchakritha143s-projects/registration-wizard/2dT61HC71BazdLz7w
 ## Screenshots
 
 ### Step-01 : Personal Information
-<img width="1916" height="1080" alt="Screenshot 2026-05-24 224038" src="https://github.com/user-attachments/assets/060d142b-744c-4a48-b236-7c0b5513876b" />
+<img width="1914" height="1140" alt="Screenshot 2026-05-26 213242" src="https://github.com/user-attachments/assets/ed87c7fb-5cd3-4b43-a107-643047f262c5" />
 
 ### Step-02 : Account Details
-<img width="1919" height="1029" alt="Screenshot 2026-05-24 224117" src="https://github.com/user-attachments/assets/a4c14d6c-1782-424b-b807-834e9e430287" />
+<img width="1919" height="1138" alt="Screenshot 2026-05-26 213337" src="https://github.com/user-attachments/assets/c9899475-5a6d-4fa7-a9b8-b1a0396e5099" />
 
 ### Step-03 : Review Details
-<img width="1919" height="1037" alt="Screenshot 2026-05-24 224135" src="https://github.com/user-attachments/assets/7011eea1-eea4-4d96-b055-566374201564" />
+<img width="1919" height="1131" alt="Screenshot 2026-05-26 213352" src="https://github.com/user-attachments/assets/5814006b-9e58-4c9d-bdc8-7b583f9204b4" />
 
 ### Success page
 <img width="1912" height="1083" alt="Screenshot 2026-05-24 224149" src="https://github.com/user-attachments/assets/16b1267b-00d0-4028-b761-fc1af4df26dd" />
