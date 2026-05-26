@@ -47,6 +47,10 @@ function App() {
 
   return (
     <div className="container">
+      <div className="app-header">
+        <h1>Registration Wizard</h1>
+        <p>Complete the onboarding process in a few simple steps</p>
+      </div>
 
       <Progress step={step} />
 
